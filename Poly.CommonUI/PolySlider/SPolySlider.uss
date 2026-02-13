@@ -1,0 +1,82 @@
+.poly-slider {
+    height: auto;
+    border-color: rgb(255, 255, 255);
+    border-width: 15px;
+    border-radius: 50px;
+    padding: 15px;
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    border-top-width: 0;
+    border-right-width: 20px;
+    border-bottom-width: 0;
+    border-left-width: 20px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+}
+
+.poly-slider__fill-container {
+    border-width: 15px;
+    border-radius: 50px;
+    border-color: rgb(255, 255, 255);
+    height: 40px;
+    padding: 15px;
+    border-top-width: 5px;
+    border-right-width: 5px;
+    border-bottom-width: 5px;
+    border-left-width: 5px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    width: 100%;
+    border-left-color: rgb(0, 0, 0);
+    border-right-color: rgb(0, 0, 0);
+    border-top-color: rgb(0, 0, 0);
+    border-bottom-color: rgb(0, 0, 0);
+    flex-grow: 0;
+}
+
+.poly-slider__fill-element {
+    background-color: rgb(144, 141, 146);
+    border-radius: 20px;
+    transform-origin: left;
+    scale: 1 1;
+    width: 87%;
+    height: 100%;
+    align-self: auto;
+    align-content: auto;
+    justify-content: flex-start;
+    align-items: stretch;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+.poly-slider__text-container {
+    flex-grow: 1;
+}
+
+.poly-slider__text-element {
+    -unity-text-align: middle-center;
+    align-content: center;
+    width: 100%;
+    height: 100%;
+    font-size: 30px;
+    -unity-font-definition: url("project://database/Assets/Main/Fonts/FontAsset/Jura-Medium%20SDF.asset?fileID=11400000&guid=5aa0b3d7560693f48a71d7e4085e9578&type=2#Jura-Medium SDF");
+    color: rgb(0, 0, 0);
+    -unity-font-style: normal;
+}
+
+
+
+

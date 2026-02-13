@@ -1,0 +1,77 @@
+.poly-tabbed-menu {
+    flex-direction: column;
+    padding: 10px;
+    flex-grow: 1;
+}
+
+.unity-tab__header-label {
+    -unity-font-definition: url("project://database/Assets/Main/Fonts/FontAsset/CabinSketch-Bold%20SDF.asset?fileID=11400000&guid=0323774a067149743ad3a553553605f2&type=2#CabinSketch-Bold SDF");
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+}
+
+.unity-tab-view__header-container {
+    flex-grow: 1;
+}
+
+.unity-tab__header-underline {
+}
+
+.unity-tab__header {
+    flex-grow: 0;
+    justify-content: center;
+    background-image: url("project://database/Assets/Main/2D/UI/buttonIdle.png?fileID=21300000&guid=d913a9671594f674b9e119e9674a1892&type=3#buttonIdle");
+    height: 75px;
+    -unity-slice-left: 1;
+    -unity-slice-top: 1;
+    -unity-slice-right: 1;
+    -unity-slice-bottom: 1;
+    min-width: 250px;
+}
+
+.unity-tab-view__content-viewport {
+    flex-grow: 0;
+    align-items: flex-start;
+}
+
+.unity-tab-view__content-container {
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+    background-image: url("project://database/Assets/Main/2D/UI/menuChecker.png?fileID=21300000&guid=307e7db617702674180eba1955b25dff&type=3#menuChecker");
+    -unity-slice-left: 1;
+    -unity-slice-top: 1;
+    -unity-slice-right: 1;
+    -unity-slice-bottom: 1;
+    flex-grow: 1;
+    height: 330px;
+}
+
+.unity-tab__content-container {
+    padding-top: 75px;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-bottom: 100px;
+    flex-direction: row;
+    align-self: center;
+}
+
+.poly-tabbed-menu__scroll-entry {
+    flex-grow: 1;
+    flex-direction: row;
+}
+
+.unity-scroll-view__content-container {
+    justify-content: space-evenly;
+    flex-grow: 1;
+}
+
+.unity-scroll-view__content-viewport {
+    flex-grow: 1;
+}
+
+.poly-tabbed-menu__button-entry {
+    width: 128px;
+    height: 128px;
+}

@@ -1,0 +1,88 @@
+.poly-expandable-tab__top {
+    position: absolute;
+    width: 80%;
+    height: 30%;
+    transform-origin: bottom;
+    top: auto;
+    bottom: 70%;
+}
+
+.poly-expandable-tab__bottom {
+    position: absolute;
+    width: 80%;
+    height: 30%;
+    transform-origin: top;
+    bottom: 0;
+    top: 54%;
+    left: 168px;
+}
+
+.poly-expandable-tab__tab-icon {
+    width: 32px;
+    height: 32px;
+    background-color: rgba(0, 0, 0, 0);
+    margin-right: 15px;
+    margin-left: 15px;
+}
+
+.poly-expandable-tab__tab-label {
+    -unity-font-definition: url("project://database/Assets/Main/Fonts/FontAsset/CabinSketch-Regular%20SDF.asset?fileID=11400000&guid=e06954f44fdd24b4bb003a8add1e5938&type=2#CabinSketch-Regular SDF");
+    font-size: 40px;
+    color: rgb(255, 255, 255);
+}
+
+.poly-expandable-tab__content {
+    flex-basis: 80%;
+    background-color: rgb(0, 0, 0);
+}
+
+.poly-expandable-tab__button-top {
+    flex-basis: 20%;
+    background-color: rgb(39, 72, 103);
+    width: 23%;
+    left: 0%;
+    bottom: 0;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    align-content: flex-start;
+    align-self: flex-start;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-left-color: rgb(255, 255, 255);
+    border-right-color: rgb(255, 255, 255);
+    border-top-color: rgb(255, 255, 255);
+    border-bottom-color: rgb(255, 255, 255);
+    border-top-width: 3px;
+    border-right-width: 3px;
+    border-left-width: 3px;
+}
+
+.poly-expandable-tab__button-bottom {
+    flex-basis: 20%;
+    background-color: rgb(39, 72, 103);
+    width: 23%;
+    left: 0%;
+    bottom: 0;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    align-content: flex-start;
+    align-self: flex-start;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-left-color: rgb(255, 255, 255);
+    border-right-color: rgb(255, 255, 255);
+    border-top-color: rgb(255, 255, 255);
+    border-bottom-color: rgb(255, 255, 255);
+    border-top-width: 0;
+    border-right-width: 3px;
+    border-left-width: 3px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-bottom-width: 3px;
+}

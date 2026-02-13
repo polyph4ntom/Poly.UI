@@ -1,0 +1,17 @@
+.poly-toggle-row {
+    flex-direction: row;
+    padding: 5px;
+}
+
+.poly-toggle-row__leftArea {
+    flex-direction: row;
+    width: auto;
+    height: auto;
+}
+
+.poly-toggle-row__rightArea {
+    flex-direction: row;
+    width: 100%;
+    height: auto;
+    justify-content: flex-start;
+}

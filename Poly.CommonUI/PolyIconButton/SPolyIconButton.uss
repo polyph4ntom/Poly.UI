@@ -1,0 +1,70 @@
+.poly-icon-button {
+    width: 100%;
+    flex-direction: row;
+    padding-bottom: 16px;
+    padding-top: 16px;
+    flex-grow: 0;
+    flex-wrap: nowrap;
+    align-content: auto;
+    justify-content: flex-start;
+    min-width: auto;
+    padding-left: 1px;
+}
+
+.poly-icon-button__icon {
+    background-image: url("project://database/Assets/Main/2D/UI/level.png?fileID=2800000&guid=eb8eefade211aa64f95af27139b6d89e&type=3#level");
+    width: 91px;
+    height: 26px;
+    padding-right: 0;
+    padding-left: 0;
+    margin-right: 0;
+    background-size: contain;
+    align-self: center;
+    min-width: 10%;
+    min-height: 10%;
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+}
+
+.poly-icon-button__label {
+    width: 400px;
+    flex-grow: 0;
+    padding-left: 16px;
+    font-size: 250%;
+    min-width: 10%;
+    min-height: 10%;
+    align-self: center;
+    align-content: center;
+    -unity-text-align: middle-left;
+    color: rgb(255, 255, 255);
+    flex-shrink: 1;
+    white-space: nowrap;
+    text-overflow: clip;
+    -unity-font-definition: url("project://database/Assets/Main/Fonts/FontAsset/CabinSketch-Bold%20SDF.asset?fileID=11400000&guid=0323774a067149743ad3a553553605f2&type=2#CabinSketch-Bold SDF");
+}
+
+.poly-icon-button:hover .poly-icon-button__label {
+    color: rgb(255, 212, 29);
+    transition-property: color;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+}
+
+.poly-icon-button:hover .poly-icon-button__icon {
+    -unity-background-image-tint-color: rgb(255, 212, 29);
+    transition-property: -unity-background-image-tint-color;
+    transition-duration: 0.2s;
+}
+
+.poly-icon-button:active .poly-icon-button__label {
+    color: rgb(255, 162, 64);
+    transition-property: color;
+    transition-duration: 0.1s;
+    transition-timing-function: linear;
+}
+
+.poly-icon-button:active .poly-icon-button__icon {
+    -unity-background-image-tint-color: rgb(255, 162, 64);
+    transition-property: -unity-background-image-tint-color;
+    transition-duration: 0.1s;
+    transition-timing-function: linear;
+}

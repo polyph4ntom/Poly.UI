@@ -1,0 +1,56 @@
+.poly-expandable-button-menu {
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+}
+
+.poly-expandable-button-menu__container {
+    align-self: stretch;
+    padding-left: 0;
+    padding-right: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 55px;
+    border-top-left-radius: 32px;
+    border-top-right-radius: 32px;
+    border-bottom-right-radius: 32px;
+    border-bottom-left-radius: 32px;
+}
+
+.poly-expandable-button-menu__container-header {
+    padding: 10px;
+    padding-right: 0;
+    padding-left: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.poly-expandable-button-menu__container-content {
+    padding-left: 0;
+    padding-right: 0;
+    padding-bottom: 10px;
+}
+
+.poly-expandable-button-menu__switch {
+    position: relative;
+    align-self: center;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 30px;
+    background-size: 64px;
+}
+
+.poly-expandable-button-menu__element {
+    position: relative;
+    align-self: center;
+    width: 64px;
+    height: 64px;
+    margin: 8px;
+    border-radius: 25px;
+    background-size: 50px;
+    background-color: rgb(182, 174, 159);
+}

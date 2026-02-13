@@ -1,0 +1,17 @@
+{
+    "name": "Poly.CommonUI",
+    "rootNamespace": "",
+    "references": [
+        "GUID:92bc0159a0d1b884ab4845b6b992edb1",
+        "GUID:1fb06c92f0ed622459b0b53182e04189"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
